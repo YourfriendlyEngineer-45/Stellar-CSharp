@@ -1,0 +1,16 @@
+root = true
+
+[*.cs]
+dotnet_diagnostic.CA1031.severity = error
+dotnet_diagnostic.CA2000.severity = error
+dotnet_diagnostic.CA2007.severity = error
+dotnet_diagnostic.CA2101.severity = error
+dotnet_diagnostic.CS8600.severity = error
+dotnet_diagnostic.CS8602.severity = error
+dotnet_diagnostic.CS8603.severity = error
+dotnet_diagnostic.CS8604.severity = error
+dotnet_diagnostic.CS8618.severity = error
+dotnet_diagnostic.CS8625.severity = error
+dotnet_diagnostic.IDE0005.severity = warning
+csharp_prefer_braces = true:warning
+csharp_style_var_for_built_in_types = true:warning

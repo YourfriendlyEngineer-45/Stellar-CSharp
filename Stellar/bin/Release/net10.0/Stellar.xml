@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Stellar</name>
+    </assembly>
+    <members>
+        <member name="T:Stellar.Arena">
+            <summary>Arena memory for Stellar C#.</summary>
+        </member>
+        <member name="M:Stellar.Arena.Run(System.Action)">
+            <summary>Runs a job with real Arena memory.</summary>
+            <param name="job">The job to run.</param>
+        </member>
+        <member name="T:Stellar.GC">
+            <summary>GC memory for Stellar C#.</summary>
+        </member>
+        <member name="M:Stellar.GC.Run(System.Action)">
+            <summary>Runs a job with real GC memory.</summary>
+            <param name="job">The job to run.</param>
+        </member>
+        <member name="T:Stellar.Manual">
+            <summary>Manual memory for Stellar C#.</summary>
+        </member>
+        <member name="M:Stellar.Manual.Run(System.Action)">
+            <summary>Runs a job with real Manual memory.</summary>
+            <param name="job">The job to run.</param>
+        </member>
+        <member name="T:Stellar.Program">
+            <summary>Stellar C# demo program.</summary>
+        </member>
+    </members>
+</doc>

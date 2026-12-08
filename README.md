@@ -24,3 +24,7 @@ dotnet add package Stellar.Library --version 1.0.0
 ## Why C#?
 
 C# is desperate for LLVM. JVM already has Panama. CLR does not. Stellar gives C# devs Manual and Arena without painful P/Invoke.
+
+Built by Aeron Josh - YourfriendlyEngineer-45. In PRoot on my phone, in Parañaque.
+
+Free, MIT.

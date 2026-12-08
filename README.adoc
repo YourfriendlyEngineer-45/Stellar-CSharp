@@ -8,14 +8,32 @@ Stellar gives C# Rust power without learning Rust.
 dotnet add package Stellar.Library --version 1.0.0
 
 
-== Quick Start
+== How to Use
+Make a Program.cs file in your project. Copy this real code. This is the real Program.cs from Stellar v1.0.0, not a simplified Hello.
+
 [source,csharp,subs="none"]
 
-using Stellar;
+namespace Stellar;
 
-Manual.Run(() => Console.WriteLine("Hello"));
-Arena.Run(() => Console.WriteLine("Fast"));
-GC.Run(() => Console.WriteLine("Safe"));
+internal sealed class Program
+{
+    private static void Main()
+    {
+        Console.WriteLine("Stellar C# v1.0.0 - CLR + LLVM, Real");
+        Manual.Run(() => Console.WriteLine("Hello from Manual"));
+        Arena.Run(() => Console.WriteLine("Hello from Arena"));
+        GC.Run(() => Console.WriteLine("Hello from GC"));
+    }
+}
+
+
+To run it, use this. It uses Manual for manual memory, Arena for block memory, GC for GC memory. You just call Run, Stellar handles memory.
+
+== Run
+[source,bash,subs="none"]
+
+dotnet build -m:1 -c Release
+dotnet run --no-build -c Release
 
 
 == Real Output

@@ -1,0 +1,41 @@
+= Stellar.Library - C#
+One library. CLR + LLVM. GC + Manual + Arena. Real.
+Stellar gives C# Rust power without learning Rust.
+
+== Install
+[source,bash]
+
+dotnet add package Stellar.Library --version 1.0.0
+
+
+== Quick Start
+[source,csharp]
+
+using Stellar;
+
+Manual.Run(() => Console.WriteLine("Hello"));
+Arena.Run(() => Console.WriteLine("Fast"));
+GC.Run(() => Console.WriteLine("Safe"));
+
+
+== Real Output
+[source,text]
+
+[Stellar C#] Real Manual allocated 1024 bytes, stored: 99
+[Stellar C#] Real Manual freed manually.
+[Stellar C#] Real Arena allocated 1024 bytes, stored: 42
+[Stellar C#] Real Arena cleared.
+[Stellar C#] Real GC allocated 1024 bytes, first byte: 7
+[Stellar C#] Real GC freed, GC handled it.
+
+
+== Why Stellar
+Manual, Arena, GC. Written once. Used everywhere.
+Same code on Chip, Terminal, Locker, Cloud.
+Small APIs control memory. Memory controls hardware.
+
+== Open-Core and Enterprise
+Open-Core is free, MIT, for everyone.
+Enterprise Pro is 99 dollars per month, for small teams.
+Enterprise is 999 dollars per month, for big companies.
+License: MIT

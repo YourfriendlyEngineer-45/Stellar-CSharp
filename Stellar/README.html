@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stellar.Library - C#</title>
+<style>
+body { font-family: sans-serif; padding: 16px; max-width: 700px; margin: auto; line-height: 1.6; }
+h1 { font-size: 28px; }
+h2 { margin-top: 28px; }
+code { background: #f2f2f2; padding: 2px 6px; }
+pre { background: #111; color: #fff; padding: 12px; overflow-x: auto; }
+pre code { background: none; padding: 0; }
+</style>
+</head>
+<body>
+<h1>Stellar.Library - C#</h1>
+<p>One library. CLR + LLVM. GC + Manual + Arena. Real.</p>
+<p>Stellar gives C# Rust power without learning Rust. Write C#, get native speed, with safety.</p>
+<h2>Install</h2>
+<pre><code>dotnet add package Stellar.Library --version 1.0.0</code></pre>
+<h2>Quick Start</h2>
+<pre><code>using Stellar;
+
+Manual.Run(() => Console.WriteLine("Hello"));
+Arena.Run(() => Console.WriteLine("Fast"));
+GC.Run(() => Console.WriteLine("Safe"));</code></pre>
+<h2>Real Output</h2>
+<pre><code>[Stellar C#] Real Manual allocated 1024 bytes, stored: 99
+[Stellar C#] Real Manual freed manually.
+[Stellar C#] Real Arena allocated 1024 bytes, stored: 42
+[Stellar C#] Real Arena cleared.
+[Stellar C#] Real GC allocated 1024 bytes, first byte: 7
+[Stellar C#] Real GC freed, GC handled it.</code></pre>
+<h2>Why Stellar</h2>
+<p>Manual, Arena, GC. Written once. Used everywhere. Same code on Chip, Terminal, Locker, Cloud.</p>
+<p>Small APIs control memory. Memory controls hardware. Hardware controls the world.</p>
+<h2>Open-Core and Enterprise</h2>
+<p>Open-Core is free, MIT, for everyone.</p>
+<p>Enterprise Pro is 99 dollars per month, for small teams.</p>
+<p>Enterprise is 999 dollars per month, for big companies.</p>
+<p>License: MIT</p>
+</body>
+</html>

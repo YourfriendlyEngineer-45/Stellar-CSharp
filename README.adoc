@@ -5,7 +5,7 @@ Stellar gives C# Rust power without learning Rust.
 == Install
 [source,bash,subs="none"]
 
-dotnet add package Stellar.Library --version 1.0.0
+dotnet add package Stellar.Library --version 1.0.1
 
 
 == How to Use the APIs
@@ -26,7 +26,7 @@ Arena.Run(() => CountParcels());
 GC, for when you let GC free. Use it for showing, for UI.
 [source,csharp,subs="none"]
 
-GC.Run(() => ShowParcels());
+Stellar.GC.Run(() => ShowParcels());
 
 
 That is it. You do not write Alloc, you do not write Free, you do not write unsafe. You just call Run.

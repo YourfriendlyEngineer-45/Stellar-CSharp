@@ -8,26 +8,28 @@ Stellar gives C# Rust power without learning Rust.
 dotnet add package Stellar.Library --version 1.0.0
 
 
-== How to Use
-Make a Program.cs file in your project. Copy this real code. This is the real Program.cs from Stellar v1.0.0, not a simplified Hello.
+== How to Use the APIs
+You only need 3 APIs. Pick one, put your job inside Run, Stellar handles memory.
 
+Manual, for when you free by hand. Use it for lockers, for hardware.
 [source,csharp,subs="none"]
 
-namespace Stellar;
-
-internal sealed class Program
-{
-    private static void Main()
-    {
-        Console.WriteLine("Stellar C# v1.0.0 - CLR + LLVM, Real");
-        Manual.Run(() => Console.WriteLine("Hello from Manual"));
-        Arena.Run(() => Console.WriteLine("Hello from Arena"));
-        GC.Run(() => Console.WriteLine("Hello from GC"));
-    }
-}
+Manual.Run(() => OpenLocker());
 
 
-To run it, use this. It uses Manual for manual memory, Arena for block memory, GC for GC memory. You just call Run, Stellar handles memory.
+Arena, for when you free a whole block at once. Use it for counting, for fast jobs.
+[source,csharp,subs="none"]
+
+Arena.Run(() => CountParcels());
+
+
+GC, for when you let GC free. Use it for showing, for UI.
+[source,csharp,subs="none"]
+
+GC.Run(() => ShowParcels());
+
+
+That is it. You do not write Alloc, you do not write Free, you do not write unsafe. You just call Run.
 
 == Run
 [source,bash,subs="none"]

@@ -7,7 +7,7 @@ Manual.Run(() => Console.WriteLine("Hello"));
 Arena.Run(() => Console.WriteLine("Hello"));
 GC.Run(() => Console.WriteLine("Hello"));
 
-## Real output
+### Real output
 
 ```text
 [Stellar C#] Real Manual allocated 1024 bytes, stored: 99
@@ -16,12 +16,12 @@ GC.Run(() => Console.WriteLine("Hello"));
 [Stellar C#] Real Arena cleared.
 [Stellar C#] Real GC freed, GC handled it.
 
-## Install
+### Install
 
 ```bash
 dotnet add package Stellar.Library --version 1.0.0
 
-## Why C#?
+### Why C#?
 
 C# is desperate for LLVM. JVM already has Panama. CLR does not. Stellar gives C# devs Manual and Arena without painful P/Invoke.
 

@@ -15,3 +15,8 @@ GC.Run(() => Console.WriteLine("Hello"));
 [Stellar C#] Real Arena allocated 1024 bytes, stored: 42
 [Stellar C#] Real Arena cleared.
 [Stellar C#] Real GC freed, GC handled it.
+
+## Install
+
+```bash
+dotnet add package Stellar.Library --version 1.0.0

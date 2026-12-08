@@ -1,13 +1,11 @@
 using System.Runtime.InteropServices;
-
 namespace Stellar;
-
 /// <summary>Arena memory for Stellar C#.</summary>
-internal static class Arena
+public static class Arena
 {
     /// <summary>Runs a job with real Arena memory.</summary>
     /// <param name="job">The job to run.</param>
-    internal static void Run(Action job)
+    public static void Run(Action job)
     {
         ArgumentNullException.ThrowIfNull(job);
         unsafe

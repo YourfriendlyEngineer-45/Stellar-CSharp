@@ -1,13 +1,11 @@
 using System.Runtime.InteropServices;
-
 namespace Stellar;
-
 /// <summary>Manual memory for Stellar C#.</summary>
-internal static class Manual
+public static class Manual
 {
     /// <summary>Runs a job with real Manual memory.</summary>
     /// <param name="job">The job to run.</param>
-    internal static void Run(Action job)
+    public static void Run(Action job)
     {
         ArgumentNullException.ThrowIfNull(job);
         unsafe

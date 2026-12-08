@@ -15,6 +15,11 @@
     <Authors>Aeron Josh O. Lebrilla</Authors>
     <Description>One library. CLR + LLVM. GC + Manual + Arena. Real.</Description>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
-    <RepositoryUrl>https://github.com/YourfriendlyEngineer-45/Stellar-Library</RepositoryUrl>
+    <RepositoryUrl>https://github.com/YourfriendlyEngineer-45/Stellar-CSharp</RepositoryUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageTags>stellar;clr;llvm;manual;arena;gc</PackageTags>
   </PropertyGroup>
+  <ItemGroup>
+    <None Include="..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
 </Project>

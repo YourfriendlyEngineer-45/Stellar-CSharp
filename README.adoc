@@ -3,13 +3,13 @@ One library. CLR + LLVM. GC + Manual + Arena. Real.
 Stellar gives C# Rust power without learning Rust.
 
 == Install
-[source,bash]
+[source,bash,subs="none"]
 
 dotnet add package Stellar.Library --version 1.0.0
 
 
 == Quick Start
-[source,csharp]
+[source,csharp,subs="none"]
 
 using Stellar;
 
@@ -19,7 +19,7 @@ GC.Run(() => Console.WriteLine("Safe"));
 
 
 == Real Output
-[source,text]
+[source,text,subs="none"]
 
 [Stellar C#] Real Manual allocated 1024 bytes, stored: 99
 [Stellar C#] Real Manual freed manually.

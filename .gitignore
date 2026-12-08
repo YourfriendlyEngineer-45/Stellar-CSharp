@@ -1,0 +1,10 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.nupkg
+dist/
+node_modules/
+private.key
+public.key

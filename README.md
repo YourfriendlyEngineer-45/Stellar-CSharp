@@ -20,3 +20,7 @@ GC.Run(() => Console.WriteLine("Hello"));
 
 ```bash
 dotnet add package Stellar.Library --version 1.0.0
+
+## Why C#?
+
+C# is desperate for LLVM. JVM already has Panama. CLR does not. Stellar gives C# devs Manual and Arena without painful P/Invoke.

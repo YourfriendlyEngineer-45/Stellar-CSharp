@@ -3,7 +3,7 @@ using Stellar;
 
 namespace Demo;
 
-internal sealed class Program
+internal sealed class Demo
 {
     private const int Size = 1024;
     private const int Iterations = 10000;

@@ -2,6 +2,11 @@
 One library. CLR + LLVM. GC + Manual + Arena. Real.
 Stellar gives C# Rust power without learning Rust.
 
+Manual 61ms | Arena 8ms | GC 19,099ms | 1024 bytes, 10,000x
+Manual for control. Arena for speed. GC for ease.
+
+If this saves you time, star it. If you use it, tell us in Discussions.
+
 == Install
 [source,bash,subs="none"]
 
@@ -49,13 +54,26 @@ dotnet run --no-build -c Release
 [Stellar C#] Real GC freed, GC handled it.
 
 
+== Benchmarks
+1024 bytes, 10,000x, Release.
+
+Manual: stored 99, 61ms, NativeMemory.Alloc/Free, for control.
+Arena: stored 42, 8ms, AlignedAlloc/AlignedFree, for speed.
+GC: first byte 7, 19,099ms, System.GC.Collect, for ease.
+
+Arena is fastest. Manual is control. GC is easiest.
+
 == Why Stellar
 Manual, Arena, GC. Written once. Used everywhere.
 Same code on Chip, Terminal, Locker, Cloud.
 Small APIs control memory. Memory controls hardware.
 
 == Open-Core and Enterprise
-Open-Core is free, MIT, for everyone.
+Open-Core is free, 【entity-MIT¦canonical_name=MIT】, for everyone.
 Enterprise Pro is 99 dollars per month, for small teams.
 Enterprise is 999 dollars per month, for big companies.
-License: MIT
+License: 【entity-MIT¦canonical_name=MIT】
+
+== Star + Discussions
+Star this repo if you use Manual, Arena, or GC.
+Open a Discussion: Arena 8ms vs Manual 61ms vs GC 19,099ms - Which do you use?

@@ -8,7 +8,7 @@ Manual for control. Arena for speed. GC for ease.
 If this saves you time, star it. If you use it, tell us in Discussions.
 
 == Install
-[source,bash,subs="none"]
+[source,bash]
 
 dotnet add package Stellar.Library --version 1.0.1
 
@@ -17,19 +17,19 @@ dotnet add package Stellar.Library --version 1.0.1
 You only need 3 APIs. Pick one, put your job inside Run, Stellar handles memory.
 
 Manual, for when you free by hand. Use it for lockers, for hardware.
-[source,csharp,subs="none"]
+[source,csharp]
 
 Manual.Run(() => OpenLocker());
 
 
 Arena, for when you free a whole block at once. Use it for counting, for fast jobs.
-[source,csharp,subs="none"]
+[source,csharp]
 
 Arena.Run(() => CountParcels());
 
 
 GC, for when you let GC free. Use it for showing, for UI.
-[source,csharp,subs="none"]
+[source,csharp]
 
 Stellar.GC.Run(() => ShowParcels());
 
@@ -37,14 +37,14 @@ Stellar.GC.Run(() => ShowParcels());
 That is it. You do not write Alloc, you do not write Free, you do not write unsafe. You just call Run.
 
 == Run
-[source,bash,subs="none"]
+[source,bash]
 
 dotnet build -m:1 -c Release
 dotnet run --no-build -c Release
 
 
 == Real Output
-[source,text,subs="none"]
+[source,text]
 
 [Stellar C#] Real Manual allocated 1024 bytes, stored: 99
 [Stellar C#] Real Manual freed manually.
@@ -57,9 +57,27 @@ dotnet run --no-build -c Release
 == Benchmarks
 1024 bytes, 10,000x, Release.
 
-Manual: stored 99, 61ms, NativeMemory.Alloc/Free, for control.
-Arena: stored 42, 8ms, AlignedAlloc/AlignedFree, for speed.
-GC: first byte 7, 19,099ms, System.GC.Collect, for ease.
+|===
+| API | Stored | Time | Alloc / Free | Use For
+
+| Manual
+| 99
+| 61ms
+| NativeMemory.Alloc/Free
+| control
+
+| Arena
+| 42
+| 8ms
+| AlignedAlloc/AlignedFree
+| speed
+
+| GC
+| 7
+| 19,099ms
+| System.GC.Collect
+| ease
+|===
 
 Arena is fastest. Manual is control. GC is easiest.
 
@@ -69,10 +87,10 @@ Same code on Chip, Terminal, Locker, Cloud.
 Small APIs control memory. Memory controls hardware.
 
 == Open-Core and Enterprise
-Open-Core is free, 【entity-MIT¦canonical_name=MIT】, for everyone.
+Open-Core is free, MIT, for everyone.
 Enterprise Pro is 99 dollars per month, for small teams.
 Enterprise is 999 dollars per month, for big companies.
-License: 【entity-MIT¦canonical_name=MIT】
+License: MIT
 
 == Star + Discussions
 Star this repo if you use Manual, Arena, or GC.

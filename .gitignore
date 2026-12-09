@@ -12,5 +12,3 @@ bin/
 obj/
 *.nupkg
 .vs/
-StellarBank/
-StellarCloud/
